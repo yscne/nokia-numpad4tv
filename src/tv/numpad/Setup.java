@@ -37,7 +37,7 @@ public class Setup extends Activity {
         page.setPadding(pad,0,pad,0);
         setContentView(page);
         TextView title=new TextView(this);
-        title.setText("Numpad TV");
+        title.setText("Nokia Numpad TV");
         title.setTextSize(32);
         title.setTextColor(0xff76f5cd);
         title.setGravity(Gravity.CENTER);
@@ -68,7 +68,7 @@ public class Setup extends Activity {
         TextView help=new TextView(this);
         help.setGravity(Gravity.CENTER);
         help.setTextSize(16);
-        help.setText("In TV settings, enable Numpad TV and choose it as the current keyboard.\nTry 2 twice quickly for b, then pause and press 2 for a. Back closes the keyboard.");
+        help.setText("In TV settings, enable Nokia Numpad TV and choose it as the current keyboard.\nTry 2 twice quickly for b, then pause and press 2 for a. Back closes the keyboard.");
         page.addView(help);
         EditText test=new EditText(this);
         test.setSingleLine();
@@ -80,7 +80,7 @@ public class Setup extends Activity {
         page.addView(test,-2,-2);
         practice.setOnClickListener(v->{
             if(!active()){
-                Toast.makeText(this,"Choose Numpad TV as the current keyboard first",Toast.LENGTH_SHORT).show();
+                Toast.makeText(this,"Choose Nokia Numpad TV as the current keyboard first",Toast.LENGTH_SHORT).show();
                 ((InputMethodManager)getSystemService(INPUT_METHOD_SERVICE)).showInputMethodPicker();
                 return;
             }

@@ -1,6 +1,6 @@
-# Numpad TV
+# Nokia Numpad TV
 
-Sideload NumpadTV.apk on Android TV or Google TV (API 21+). Open Numpad TV, enable it under keyboard settings, then select it as the current keyboard. If the picker is unavailable, use the TV's system keyboard settings. Choose Same-key delay (200–1200 ms in presets), then Test typing. Try two quick presses of 2, pause, then press 2 once for ba. Press Back to adjust the delay and try again. Switch back using the same settings.
+Sideload NokiaNumpadTV.apk on Android TV or Google TV (API 21+). Open Nokia Numpad TV, enable it under keyboard settings, then select it as the current keyboard. If the picker is unavailable, use the TV's system keyboard settings. Choose Same-key delay (200–1200 ms in presets), then Test typing. Try two quick presses of 2, pause, then press 2 once for ba. Press Back to adjust the delay and try again. Switch back using the same settings.
 
 - Press 2 twice for b. Wait for the configured delay (500 ms by default) before starting another letter on the same key. Different keys need no pause. Press 0 for space and 1 for punctuation.
 - Arrows move the highlight. OK presses the highlighted key. Back dismisses the panel. Select Mode to cycle through abc, ABC, 123 and English T9. Star and pound can also trigger Mode and Case/Next word on supported remotes.

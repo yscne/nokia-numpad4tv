@@ -87,7 +87,7 @@ public class Keyboard extends InputMethodService {
             hint=code+"     "+options.get(index)+"     "+(index+1)+" / "+options.size();
         }
         if(mode<2)hint=Setup.delay(this)+" ms     •     "+hint;
-        header.setText("NUMPAD TV     /     "+modes[mode]+"         "+hint);
+        header.setText("NOKIA NUMPAD TV     /     "+modes[mode]+"         "+hint);
         String[] labels={"","","","Delete","","","","Mode  ›","","","",mode==3?"Next word":"Case","← Cursor","","Cursor →",action,"Select all","Copy","Cut","Paste"};
         for(int i=0;i<20;i++){
             int d=digits[i];
@@ -183,7 +183,7 @@ public class Keyboard extends InputMethodService {
                     new Thread(()->{
                         try{dictionary=new Dictionary(getAssets().open("words"));
                             timer.post(()->{loading=false;if(wantPrediction && isInputViewShown() && !secret && mode==0 && previous<0){mode=3;draw();}});
-                        }catch(Exception e){timer.post(()->loading=false);android.util.Log.e("Numpad","Dictionary unavailable",e);}
+                        }catch(Exception e){timer.post(()->loading=false);android.util.Log.e("NokiaNumpadTV","Dictionary unavailable",e);}
                     }).start();
                 }
             }else if(n==11)mode=mode==0?1:0;
